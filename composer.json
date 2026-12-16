@@ -1,12 +1,11 @@
 {
     "name": "ultrst-armada/krnllv",
-    "description": "Laravel/PHP Kernel Runtime for ULTRST-Armada & Skipo",
+    "description": "ULTRST-Armada Kernel Layer for Laravel",
     "type": "library",
     "license": "MIT",
     "require": {
         "php": ">=8.2",
-        "illuminate/support": "^11.0|^12.0",
-        "ultrst-armada/gutlv": "*"
+        "ultrst-armada/gutlv": "dev-main"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.0"
@@ -19,13 +18,6 @@
     "autoload-dev": {
         "psr-4": {
             "KrnlLV\\Tests\\": "tests/"
-        }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "KrnlLV\\KrnlLVServiceProvider"
-            ]
         }
     },
     "minimum-stability": "dev",
